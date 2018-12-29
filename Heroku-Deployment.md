@@ -11,3 +11,7 @@ Reset the database:
 * Step 6: `heroku run rake db:load_collaborators`
 * Step 7: `heroku run rake db:load_locations`
 * Step 8: `heroku run rake db:load_images`
+
+To run these commands for the development branch:
+- add  --app bookoffortresses-development to the end of heroku commands.
+Example: `heroku pg:reset DATABASE --app bookoffortresses-development`
