@@ -1,5 +1,8 @@
 Book of Fortresses is deployed using Heroku. 
 
+Precompile Assets and commit to GitHub if there are CSS/JS changes:
+ `bundle exec rake assets:precompile`
+
 To reload the database from AirTable:
 
 Reset the database:
